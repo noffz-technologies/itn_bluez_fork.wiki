@@ -15,3 +15,7 @@ This way, we can easily differentiate between versions, and the final build bina
 ## Building
 
 [How to build bluez](https://github.com/noffz-technologies/bluez/wiki/Build-bluez)
+
+## Binary repo
+
+[Nexus](http://192.168.40.185:8081/#browse/browse:noffz-raw:bluetoothd)
