@@ -1,5 +1,5 @@
 # Noffz build process
-
+```
 stop bluez
 
 sudo apt install -y build-essential autoconf automake libtool pkg-config \
@@ -16,5 +16,5 @@ sudo apt install libbluetooth-dev libopenaptx-dev libsbc-dev
 make -j$(nproc)
 
 make -j$(nproc) && sudo ./src/bluetoothd -n -d
-
+```
 -----------------------------------------------------------------
