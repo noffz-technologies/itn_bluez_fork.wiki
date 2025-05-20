@@ -5,7 +5,7 @@
 sudo apt update
 sudo apt install git build-essential libtool libdbus-1-dev \
   libudev-dev libical-dev libreadline-dev libglib2.0-dev \
-  libbluetooth-dev libusb-dev
+  libbluetooth-dev libusb-dev gdb -y
 ```
 ### If building from Git source
 ```./bootstrap   # Generates the 'configure' script```
