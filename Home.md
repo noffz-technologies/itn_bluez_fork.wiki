@@ -9,3 +9,7 @@ If the original version is `5.64`, then the modified branch name should be `5.64
 If we have multiple versions based on the same base version, use names like `5.64-noffz-ProDsp`.
 
 This way, we can easily differentiate between versions, and the final build binary will also be named accordingly, making it easily identifiable.
+
+## Building
+
+[How to build bluez](https://github.com/noffz-technologies/bluez/wiki/Build-bluez)
