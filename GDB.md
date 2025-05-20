@@ -28,6 +28,9 @@ sudo apt install git build-essential libtool libdbus-1-dev \
 - (gdb) step   # step into  
 - (gdb) next   # step over  
 - (gdb) continue   # resume  
+checkpoint
+restart <chck id>
+list
 
 ## GDB basics
 ### Run gdb  
