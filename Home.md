@@ -1,20 +1,11 @@
-# Noffz build process
-```
-stop bluez
+# Branch Naming Convention
 
-sudo apt install -y build-essential autoconf automake libtool pkg-config \
-                    libglib2.0-dev libdbus-1-dev libudev-dev libical-dev \
-                    libreadline-dev
-sudo apt install -y python3-docutils
-sudo apt install libspeexdsp-dev
-sudo apt install libbluetooth-dev libopenaptx-dev libsbc-dev
+This repository is a fork of the upstream BlueZ project.
 
+## Branching
 
-./bootstrap
-./configure --prefix=/usr --mandir=/usr/share/man --sysconfdir=/etc --localstatedir=/var
+We should name our changes and branches using the following convention:  
+If the original version is `5.64`, then the modified branch name should be `5.64-noffz`.  
+If we have multiple versions based on the same base version, use names like `5.64-noffz-ProDsp`.
 
-make -j$(nproc)
-
-make -j$(nproc) && sudo ./src/bluetoothd -n -d
-```
------------------------------------------------------------------
+This way, we can easily differentiate between versions, and the final build binary will also be named accordingly, making it easily identifiable.
