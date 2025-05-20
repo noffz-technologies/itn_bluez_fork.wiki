@@ -18,19 +18,22 @@ sudo apt install git build-essential libtool libdbus-1-dev \
 
 ### Good to know stuff
 
-- sudo systemctl stop bluetooth  
-- sudo gdb ./src/bluetoothd  
 - (gdb) break dev_disconnected  
-- (gdb) run --nodetach --debug  
 - (gdb) break adapter.c:8524  
+- (gdb) info breakpoints
+- (gdb) delete <breakpoint-number>
+
+- (gdb) run --nodetach --debug  
+
 - (gdb) bt      # backtrace  
 - (gdb) info locals  
 - (gdb) step   # step into  
 - (gdb) next   # step over  
 - (gdb) continue   # resume  
-checkpoint
-restart <chck id>
-list
+- (gdb) checkpoint
+- (gdb) info checkpoint
+- (gdb) restart <chck id>
+- (gdb) list
 
 ## GDB basics
 ### Run gdb  
