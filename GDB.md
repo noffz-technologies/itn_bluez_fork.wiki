@@ -1,31 +1,37 @@
-# GDB
+## 🔧 Build BlueZ for Debugging
 
-GDB (GNU Debugger) is a powerful debugging tool for programs written in C, C++, and other languages. It allows developers to inspect and control the execution of a program to identify and fix bugs.
-
-## Build Bluez for debug
+## Install dependencies 
+```
 sudo apt update
 sudo apt install git build-essential libtool libdbus-1-dev \
   libudev-dev libical-dev libreadline-dev libglib2.0-dev \
   libbluetooth-dev libusb-dev
+```
+### If building from Git source
+```./bootstrap   # Generates the 'configure' script```
 
-./bootstrap  # if building from git source (generates configure script)
-./configure --prefix=/usr --enable-debug CFLAGS='-g -O0'
-make -j$(nproc)
-sudo systemctl stop bluetooth
-sudo gdb ./src/bluetoothd
-(gdb) break dev_disconnected
-(gdb) run --nodetach --debug
-(gdb) break adapter.c:8524
+### Configure with debug options
+```./configure --prefix=/usr --enable-debug CFLAGS='-g -O0'```
 
-(gdb) bt      # backtrace
-(gdb) info locals
-step   # step into
-next   # step over
-continue   # resume
+### Compile
+```make -j$(nproc)```
+
+### Good to know stuff
+
+- sudo systemctl stop bluetooth  
+- sudo gdb ./src/bluetoothd  
+- (gdb) break dev_disconnected  
+- (gdb) run --nodetach --debug  
+- (gdb) break adapter.c:8524  
+- (gdb) bt      # backtrace  
+- (gdb) info locals  
+- (gdb) step   # step into  
+- (gdb) next   # step over  
+- (gdb) continue   # resume  
 
 ## GDB basics
 ### Run gdb  
-```
+
 gdb my_program
 ```
 
