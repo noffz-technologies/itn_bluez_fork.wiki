@@ -64,4 +64,4 @@ export PKG_CONFIG_PATH=/usr/lib/aarch64-linux-gnu/pkgconfig
 `./configure --host=aarch64-linux-gnu --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
   --enable-obex --enable-library --enable-experimental`
 
-make -j$(nproc)
+`make -j$(nproc)`
