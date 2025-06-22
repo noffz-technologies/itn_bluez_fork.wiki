@@ -49,7 +49,7 @@ sudo apt install libsystemd-dev:arm64
 
 `make distclean`
 Nem baj ha errorra fut. Azt jelenti, hogy még nem futtattad le korábban a ./configure -t
-
+```
 export CC=aarch64-linux-gnu-gcc
 export CXX=aarch64-linux-gnu-g++
 export AR=aarch64-linux-gnu-ar
@@ -59,8 +59,9 @@ export STRIP=aarch64-linux-gnu-strip
 export PKG_CONFIG=pkg-config
 export PKG_CONFIG_LIBDIR=/usr/lib/aarch64-linux-gnu/pkgconfig:/usr/share/pkgconfig
 export PKG_CONFIG_PATH=/usr/lib/aarch64-linux-gnu/pkgconfig
-./configure --host=aarch64-linux-gnu --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
-  --enable-obex --enable-library --enable-experimental
-checking target system type... aarch64-linux-gnu
-OBEX support: yes
+```
+
+`./configure --host=aarch64-linux-gnu --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+  --enable-obex --enable-library --enable-experimental`
+
 make -j$(nproc)
