@@ -64,4 +64,5 @@ export PKG_CONFIG_PATH=/usr/lib/aarch64-linux-gnu/pkgconfig
 ```
 ```./bootstrap
 ./configure --host=aarch64-linux-gnu --prefix=/usr --sysconfdir=/etc --localstatedir=/var --enable-library --enable-experimental`
-make -j$(nproc)```
+make -j$(nproc)
+```
