@@ -20,6 +20,7 @@ make -j$(nproc) && sudo ./src/bluetoothd -n -d
 # On ubu :3 UwU <3
 
 ## Sigh.... Add sources for arm64 and specify amd64 to default list
+Check your distro and then set repost accordingly  
 `sudo nano /etc/apt/sources.list`
 ```
 deb [arch=arm64] http://ports.ubuntu.com/ubuntu-ports focal main restricted universe multiverse
@@ -45,6 +46,7 @@ sudo apt install -y gcc-aarch64-linux-gnu g++-aarch64-linux-gnu \
     libical-dev:arm64 libreadline-dev:arm64
 sudo apt install python3-docutils
 sudo apt install libsystemd-dev:arm64
+sudo apt install libtool:arm64
 ```
 
 `make distclean`
@@ -60,8 +62,7 @@ export PKG_CONFIG=pkg-config
 export PKG_CONFIG_LIBDIR=/usr/lib/aarch64-linux-gnu/pkgconfig:/usr/share/pkgconfig
 export PKG_CONFIG_PATH=/usr/lib/aarch64-linux-gnu/pkgconfig
 ```
-
-`./configure --host=aarch64-linux-gnu --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
-  --enable-obex --enable-library --enable-experimental`
+`./bootstrap`
+`./configure --host=aarch64-linux-gnu --prefix=/usr --sysconfdir=/etc --localstatedir=/var --enable-library --enable-experimental`
 
 `make -j$(nproc)`
